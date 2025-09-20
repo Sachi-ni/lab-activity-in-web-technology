@@ -1,1 +1,3 @@
 "This is first file" 
+"Web development refers to building, creating, and maintaining websites. It includes aspects such as web design, web publishing, web programming, and database management."
+"There are two major areas: Frontend and Backend which forms the backbone of web development each plays a crucial role in creating seamless, functional web experiences." 
