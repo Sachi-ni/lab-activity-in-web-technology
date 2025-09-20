@@ -1,0 +1,1 @@
+"Frontend frameworks and libraries are pre-written collections of code that simplify and expedite the frontend development process. They provide reusable components, structures, and utilities, allowing developers to focus on creating unique features rather than reinventing the wheel" 
